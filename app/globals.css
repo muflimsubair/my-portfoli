@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* Root Variables */
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+/* Theme Mapping */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Base Styles */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Animated Gradient Background */
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+/* Premium Gradient Background */
+
+.animated-gradient {
+  background: linear-gradient(
+    -45deg,
+    #000000,
+    #1e3a8a,
+    #4c1d95,
+    #0f172a
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+/* Text Selection Styling */
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
+
+/* Scrollbar Styling (Premium Look) */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
