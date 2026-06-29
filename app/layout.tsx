@@ -13,15 +13,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammed Muflim Subair | Full Stack Developer",
+  title: "Muhammed Muflim Subair | Python Developer & AI/ML Engineer",
   description:
-    "Portfolio of Muhammed Muflim Subair — Full Stack Developer specializing in AI systems, intelligent automation, and scalable web applications.",
+    "Portfolio of Muhammed Muflim Subair — Python Developer & AI/ML Engineer specializing in RAG & LLM Systems, Backend Engineering, and Intelligent Automation.",
   keywords: [
-    "Full Stack Developer",
-    "AI Developer",
-    "Next.js Developer",
     "Python Developer",
-    "Automation Developer",
+    "AI/ML Engineer",
+    "RAG & LLM Systems",
+    "Backend Engineering",
+    "FastAPI",
+    "Django",
+    "Next.js",
+    "n8n",
     "Portfolio"
   ],
   authors: [{ name: "Muhammed Muflim Subair" }],
